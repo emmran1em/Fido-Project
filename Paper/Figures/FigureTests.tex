@@ -1,0 +1,34 @@
+\documentclass[a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,graphicx,tikz,circuitikz,pgfplots,filecontents,pgfplotstable,booktabs,fixltx2e}
+
+\pgfplotsset{compat=1.8}
+\usetikzlibrary{decorations.pathmorphing}
+
+\usepackage[justification=centering]{caption}
+\usetikzlibrary{arrows,fit,patterns}
+
+\usetikzlibrary{matrix}
+
+
+\title{Test Document for \LaTeX \ Figures}
+
+\author{Joshua Gruenstein and Michael Truell}
+
+\date{\today}
+
+\begin{document}
+	\maketitle
+
+	\section{Figures}
+	\centering
+
+	\begin{figure}[ht]
+		\centering
+		\input{FidoNeuralNetwork.tex}
+
+
+	\end{figure}
+\end{document}
