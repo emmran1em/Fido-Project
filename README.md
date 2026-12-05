@@ -18,3 +18,5 @@ Fido was tested on a computer simulated robot with a motor control system, a lar
 ## Awards
 
 In 2016, Fido advanced to the finals of the New York City Science and Engineering Fair.  There it won the Intel Excellence in Computer Science award, placed first in the Computer Science category, and was selected to represent NYC at the Intel International Science and Engineering Fair (ISEF). At ISEF, Fido won the second place NASA award, a visit to CERN, and second place in its category (Robotics and Intelligent Machines).
+
+co-authored by Emmran M and Erfan M 
